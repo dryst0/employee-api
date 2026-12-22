@@ -22,12 +22,12 @@
 		<revision>local</revision>
 		<disruptor.version>4.0.0</disruptor.version>
 		<springdoc.version>3.3.0</springdoc.version>
-		<archunit.version>1.4.1</archunit.version>
+		<archunit.version>1.5.1</archunit.version>
 		<google.bean-matcher.version>0.14</google.bean-matcher.version>
-		<lombok.version>1.18.42</lombok.version>
-		<pyroscope.version>2.5.1</pyroscope.version>
+		<lombok.version>1.18.48</lombok.version>
+		<pyroscope.version>2.10.0</pyroscope.version>
 		<!-- CVE overrides — remove once Spring Boot parent includes patched versions -->
-		<commons-compress.version>1.26.0</commons-compress.version>
+		<commons-compress.version>1.28.0</commons-compress.version>
 		<!-- GHSA-p9jg-fcr6-3mhf: r2dbc-postgresql 1.1.3 pulls scram 3.2 -->
 		<scram.version>3.4</scram.version>
 	</properties>
@@ -294,7 +294,7 @@
 			<plugin>
 				<groupId>org.springdoc</groupId>
 				<artifactId>springdoc-openapi-maven-plugin</artifactId>
-				<version>1.5</version>
+				<version>1.6</version>
 				<executions>
 					<execution>
 						<id>integration-test</id>
