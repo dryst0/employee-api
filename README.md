@@ -6,7 +6,7 @@ Built through modern pair programming: an AI agent drives (writes the code) whil
 
 ## Tech Stack
 
-- Java 25, Spring Boot 3.5.11, Spring WebFlux, Spring Data R2DBC
+- Java 25, Spring Boot 3.5.16, Spring WebFlux, Spring Data R2DBC
 - PostgreSQL 17.8, Flyway migrations
 - Maven 3.9.12, Spring Boot Buildpacks (Paketo)
 - Log4j2, Micrometer Tracing, OpenTelemetry, Prometheus, Grafana, Tempo

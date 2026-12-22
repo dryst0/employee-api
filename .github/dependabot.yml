@@ -6,8 +6,14 @@ updates:
     schedule:
       interval: weekly
       day: monday
+    # Most malicious releases are caught and yanked within days; never adopt one on day zero.
+    cooldown:
+      default-days: 7
     groups:
+      # Majors get their own PRs: a failing major in this group (Boot 4.0.5 in #23)
+      # held back every minor and patch fix behind it.
       maven-dependencies:
+        update-types: [minor, patch]
         patterns:
           - '*'
 
@@ -16,6 +22,8 @@ updates:
     schedule:
       interval: weekly
       day: monday
+    cooldown:
+      default-days: 7
     groups:
       github-actions:
         patterns:
