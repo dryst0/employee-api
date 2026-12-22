@@ -6,7 +6,7 @@ Built through modern pair programming: an AI agent drives (writes the code) whil
 
 ## Tech Stack
 
-- Java 25, Spring Boot 3.5.16, Spring WebFlux, Spring Data R2DBC
+- Java 25, Spring Boot 4.2.0, Spring WebFlux, Spring Data R2DBC
 - PostgreSQL 17.8, Flyway migrations
 - Maven 3.9.12, Spring Boot Buildpacks (Paketo)
 - Log4j2, Micrometer Tracing, OpenTelemetry, Prometheus, Grafana, Tempo
@@ -148,7 +148,7 @@ The AOT cache step exits with code 1 despite success. Disabled via `BP_JVM_CDS_E
 
 ### Flyway does not support PostgreSQL 18
 
-Flyway 11.7.2 (managed by Spring Boot 3.5) warns that PostgreSQL 18 is untested. Pinned to PostgreSQL 17.8 — keep docker-compose and Testcontainers config in sync since they are coupled.
+PostgreSQL stays on 17.8: Flyway 11.7.2 (Spring Boot 3.5) warned that PostgreSQL 18 was untested; recheck before moving to 18 under Boot 4.2's Flyway 12.11.0. Pinned to PostgreSQL 17.8 — keep docker-compose and Testcontainers config in sync since they are coupled.
 
 ### CLAUDE.md over MCP memory server for project context
 

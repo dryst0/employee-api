@@ -27,7 +27,7 @@ class FlywayBaselineOnMigrateIT {
     static class NoOpFlywayMigrationConfig {
 
         @Bean
-        org.springframework.boot.autoconfigure.flyway.FlywayMigrationStrategy flywayMigrationStrategy() {
+        org.springframework.boot.flyway.autoconfigure.FlywayMigrationStrategy flywayMigrationStrategy() {
             return flyway -> {};
         }
     }
