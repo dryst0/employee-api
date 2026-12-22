@@ -11,12 +11,8 @@ on:
       - '.github/workflows/ci.yml'
   pull_request:
     branches: [ main ]
-    paths:
-      - 'src/**'
-      - 'pom.xml'
-      - '.mvn/**'
-      - 'mvnw'
-      - '.github/workflows/ci.yml'
+    # No paths filter: `test` is a required check, and a PR that never runs it
+    # (e.g. docs-only) can never merge.
 
 concurrency:
   group: ci-${{ github.event.pull_request.number || github.ref }}
