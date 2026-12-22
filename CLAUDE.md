@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Employee API — a RESTful CRUD API built with Java 25, Spring Boot 3.5, Spring WebFlux, Spring Data R2DBC, and PostgreSQL. Packaged as a container image using Spring Boot Buildpacks.
+Employee API — a RESTful CRUD API built with Java 25, Spring Boot 4.2, Spring WebFlux, Spring Data R2DBC, and PostgreSQL. Packaged as a container image using Spring Boot Buildpacks.
 
 ## Build & Run Commands
 
